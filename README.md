@@ -51,9 +51,6 @@ Netflix_Data_Analysis/
 🔹 **Movie Duration Distribution**  
 ![Movie Duration](movie_duration_hist.png)  
 
-🔹 **Shows Released Per Year**  
-![Shows Per Year](shows_per_year_scatter.png)  
-
 🔹 **Top 10 Countries by Content**  
 ![Top Countries](top_countries_hbar.png)  
 
@@ -69,9 +66,5 @@ Netflix_Data_Analysis/
    git clone https://github.com/yourusername/netflix-data-analysis.git
    cd netflix-data-analysis
 
-Install dependencies
-pip install pandas matplotlib
 
-Run the Script
-python netflixanalysis.py
 
